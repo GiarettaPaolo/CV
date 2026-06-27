@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.auxlock
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.dvi
+*.ps
+
+# Generated PDF for this document
+main.pdf
+
+# Common package/build caches
+_minted-*
