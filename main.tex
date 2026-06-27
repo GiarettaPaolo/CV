@@ -1,13 +1,222 @@
-\documentclass{article}
+%-------------------------
+% Resume in Latex
+% Author : Paolo Giaretta
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
 
-\title{CV}
-\author{Paolo Giaretta}
-\date{May 2026}
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{fontawesome5}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.530in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.45in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{rm}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlist[itemize]{topsep=2pt, partopsep=0pt, itemsep=1pt, parsep=0pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item[]
+    \begin{tabular*}{\linewidth}[t]{@{}c@{\hspace{0.4em}}l@{\extracolsep{\fill}}r@{}}
+      \textbullet & \textbf{#1} & #2 \\
+       & \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0em, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=2em]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 \begin{document}
 
-\maketitle
+%----------HEADING----------
 
-\section{Introduction}
+\begin{center}
+    \textbf{\Huge \scshape Paolo Giaretta} \\ \vspace{5pt}
+    \small +1 (617)-216-8494 $|$ \href{mailto:pgiarett@gmail.com}{pgiarett@gmail.com} $|$
+  \href{https://linkedin.com/in/paologiaretta}{\faIcon{linkedin}~paologiaretta} $|$
+  \href{https://github.com/GiarettaPaolo}{\faIcon{github}~GiarettaPaolo} $|$
+  \href{https://scholar.google.com/citations?user=9UGtLK4AAAAJ&hl=en&inst=4757196112871156912&oi=ao}{\faIcon{graduation-cap}~Scholar} $|$
+  \href{https://example.com}{\faIcon{globe}~Website}
+\end{center}
 
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Massachusetts Institute of Technology (MIT)}{Cambridge, MA, USA}
+      {Master's Thesis Student -- Laboratory for Information and Decision Systems (LIDS)}{Feb. 2026 -- Present}
+      \begin{itemize}
+        \item[\textemdash] Working with Prof. Navid Azizan on safe and reliable machine learning for robotic applications, with a focus on hard-constrained diffusion sampling. 
+        \item[\textemdash] Publication: \textit{DiRecT: Safe Diffusion-Based Planning via Receding-Horizon Denoising, P. Giaretta, Z. Li, N. Azizan} \href{https://arxiv.org/abs/2606.15359}{[Under review at NeurIPS 2026]}.
+      \end{itemize}
+    \resumeSubheading
+      {École Polytechnique Fédérale de Lausanne (EPFL)}{Lausanne, Switzerland}
+      {M.Sc. Data Science and Mechanical Engineering -- 5.95/6.0 GPA (top 1\%)}{Sep. 2023 -- Sep. 2026}
+      \begin{itemize}
+        \item[\textemdash] Coursework: Deep Learning, Reinforcement Learning, Convex Optimization, Applied Machine Learning. 
+        \item[\textemdash] Teaching Assistant for the courses \textit{Machine Learning Programming} and \textit{Numerical Flow Simulation}. 
+      \end{itemize}
+    \resumeSubheading
+      {Politecnico di Milano}{Milan, Italy}
+      {B.Sc. Aerospace Engineering -- 110 cum laude/110, 29.74/30 GPA (top 1\%)}{Sep. 2023 -- Sep. 2026}
+  \resumeSubHeadingListEnd
+
+%---------------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {European Space Agency}{Noordwijk, Netherlands}
+      {Machine Learning Engineer Intern -- Advanced Concepts Team}{Sep. 2025 -- Nov. 2025}
+      \begin{itemize}
+        \item[\textemdash] Optimized solar sail trajectories with PPO for low-thrust, long-horizon missions, emphasizing constraint handling and simulation-driven training. Improved transfer times by 20\% compared to state-of-the-art genetic baselines.
+      \end{itemize}
+
+    \resumeSubheading
+      {BMW Group}{Munich, Germany}
+      {Machine Learning Engineer Intern -- Research \& Development, Aerodynamics}{Jan. 2025 -- Jul. 2025}
+      \begin{itemize}
+        \item[\textemdash] Researched GNNs and Graph Transformers for next-generation vehicle drag prediction, with emphasis on tire-shape modeling. Optimized for sub-second inference with 1M+ mesh points on a single H100 GPU.
+        \item[\textemdash] Built pipelines for 3D scan acquisition, experiment management, and distributed training/inference.
+      \end{itemize}
+
+  \resumeSubHeadingListEnd
+
+\vspace{-0.25cm}
+
+%-----------RESEARCH PROJECTS-----------------
+\section{Research Projects}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Inductive Moment Matching for Discrete Language Diffusion}{Lausanne, Switzerland}
+      {CLAIRE Laboratory -- Prof. Caglar Gulcehre}{Jun. 2025 -- Nov. 2025}
+      \begin{itemize}
+        \item[\textemdash] Adapted Inductive Moment Matching to discrete language diffusion by replacing Gaussian/Laplacian kernels in the MMD loss with information-diffusion kernels. Optimized training and evaluation for dLLMs with 100M+ parameters.
+      \end{itemize}
+
+    \resumeSubheading
+      {Diffusion Based Counterfactual Attacks}{Lausanne, Switzerland}
+      {Computer Vision Laboratory -- Prof. Pascal Fua, Mathieu Salzmann}{Sep. 2024 -- Jan. 2025}
+      \begin{itemize}
+        \item[\textemdash] Developed adversarial attacks using DDPM-generated counterfactuals to stress-test classifier robustness, implementing adjoint-sensitivity backpropagation through the full stochastic diffusion process.
+      \end{itemize}
+
+    \resumeSubheading
+      {Reinforcement Learning for Design Optimization}{Lausanne, Switzerland}
+      {Laboratory for Applied Mechanical Design -- Prof. J\"urg Alexander Schiffmann}{Sep. 2024 -- Jan. 2025}
+      \begin{itemize}
+        \item[\textemdash] Optimized multi-component actuator designs with PPO, finding Pareto-efficient solutions with fewer samples than genetic optimizers.
+      \end{itemize}
+
+  \resumeSubHeadingListEnd
+
+\vspace{-0.25cm}
+
+%-----------HONORS-----------------
+\section{Honors}
+\begin{itemize}[leftmargin=1.5em]
+  \item[\textemdash] \textbf{Gold Medal} at the International Chemistry Olympiad, IChO 2019.
+  \item[\textemdash] \textbf{Gold Medal} at the National Chemistry Olympiad, 2019.
+  \item[\textemdash] \textbf{Bronze Medal} at the Italian Physics Olympiad, 2018 and 2019.
+  \item[\textemdash] \textbf{Excellence Fellowship}: scholarship awarded by EPFL to the top 3\% of incoming Master's students.
+  \item[\textemdash] \textbf{Best Freshman Prize}: scholarship awarded by Politecnico di Milano for the highest GPA.
+\end{itemize}
+
+\vspace{-0.25cm}
+
+%-----------SKILLS-----------------
+\section{Skills, Activities \& Interests}
+\begin{itemize}[leftmargin=1.2em]
+  \item[] \textbf{Languages}: English (fluent), Italian (native). GRE: (VR: 162, Q: 170, AW: 5.0).
+  \item[] \textbf{Extracurricular}: EPFL Changemakers (entrepreneurship program), EPFL Rocket Team (R\&D), Skyward Experimental Rocketry (R\&D), Fundamentals of Quantum Computing.
+  \item[] \textbf{Technical Skills}: Python, C++, Linux, PyTorch, Ansys Fluent, Abaqus, SolidWorks.
+  \item[] \textbf{Interests}: Math Puzzles, Competitive Programming, Aviation, 3D Printing, Italian Cooking, Running.
+\end{itemize}
+
+
+%-------------------------------------------
 \end{document}

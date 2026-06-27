@@ -15,8 +15,5 @@
 *.dvi
 *.ps
 
-# Generated PDF for this document
-main.pdf
-
 # Common package/build caches
 _minted-*
